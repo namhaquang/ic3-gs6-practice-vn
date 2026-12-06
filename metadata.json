@@ -1,0 +1,6 @@
+{
+  "name": "IC3 GS6 Level 1 - Hệ Thống Ôn Tập & Thi Thử",
+  "description": "Hệ thống ôn luyện toàn diện chứng chỉ Tin học Quốc tế IC3 GS6 Level 1 gồm 35 bài học theo 7 Objectives và ngân hàng 636 câu hỏi chuẩn Certiport kèm giao diện thực hành UI tương tác.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
